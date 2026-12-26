@@ -24,7 +24,7 @@ Studio product photograph of a matte sage-green ceramic teapot with a round body
 
 ### One reference image in four scenes
 
-With one reference image (size-1536) and the instruction to keep the teapot the same, the round body, spout, lid and green colour carried over into all four scenes. Without a reference, the same text prompt produced a visibly different handle joint and body shape each time.
+With one reference image (size-1536) and the instruction to keep the teapot the same, the round body, spout, lid and green colour carried over into all four scenes. Without a reference, the same text prompt produced a visibly different handle joint and body shape each time. This teapot has no logo or label. Products with printed text are harder: check every label, because the model can change it or add text.
 
 | Image | Reference | Returned | Seconds | Charge |
 |---|---|---|---|---|
